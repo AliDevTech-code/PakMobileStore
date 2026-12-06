@@ -226,8 +226,6 @@ export const PRODUCTS = [
         stockStatus: 'In Stock',
         specs: { ram: '6GB', storage: '128GB', camera: '50MP Triple', battery: '5000mAh', processor: 'Snapdragon 480+', display: '6.56" HD+' },
         variants: [{ color: 'So Purple', image: 'https://images.unsplash.com/photo-1705023291051-8413d5e91f94?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D' }]
-    }
-
     },
     {
         id: '21',
