@@ -227,5 +227,72 @@ export const PRODUCTS = [
         specs: { ram: '6GB', storage: '128GB', camera: '50MP Triple', battery: '5000mAh', processor: 'Snapdragon 480+', display: '6.56" HD+' },
         variants: [{ color: 'So Purple', image: 'https://images.unsplash.com/photo-1705023291051-8413d5e91f94?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D' }]
     }
-];
 
+    {
+        id: '21',
+        name: 'iPhone 16 Pro Max',
+        brand: 'Apple',
+        price: 489999,
+        image: 'https://images.unsplash.com/photo-1663314326576-13b6ab7fd5d4?q=80&w=1064&auto=format&fit=crop',
+        description: 'Premium Apple flagship listing. Demo price only—contact us on WhatsApp to confirm today’s market price and availability.',
+        stockStatus: 'Check Availability',
+        specs: { ram: '8GB', storage: '256GB', camera: '48MP Pro', battery: 'All-day battery', processor: 'A18 Pro', display: '6.9-inch Super Retina XDR' },
+        variants: [{ color: 'Natural Titanium', image: 'https://images.unsplash.com/photo-1663314326576-13b6ab7fd5d4?q=80&w=1064&auto=format&fit=crop' }]
+    },
+    {
+        id: '22',
+        name: 'Samsung Galaxy S25 Ultra',
+        brand: 'Samsung',
+        price: 469999,
+        image: 'https://images.unsplash.com/photo-1675285776817-632fb95aff51?q=80&w=1033&auto=format&fit=crop',
+        description: 'Premium Samsung Galaxy flagship listing. Demo price only—confirm current price, PTA status and stock on WhatsApp.',
+        stockStatus: 'Check Availability',
+        specs: { ram: '12GB', storage: '256GB', camera: '200MP Quad', battery: '5000mAh', processor: 'Snapdragon 8 Elite', display: '6.9-inch Dynamic AMOLED 2X' },
+        variants: [{ color: 'Titanium Gray', image: 'https://images.unsplash.com/photo-1675285776817-632fb95aff51?q=80&w=1033&auto=format&fit=crop' }]
+    },
+    {
+        id: '23',
+        name: 'Xiaomi 15',
+        brand: 'Xiaomi',
+        price: 259999,
+        image: 'https://images.unsplash.com/photo-1701696255815-14a98bc1afcd?q=80&w=1064&auto=format&fit=crop',
+        description: 'Compact flagship smartphone listing. Demo price only—message us to confirm the latest price and availability.',
+        stockStatus: 'Check Availability',
+        specs: { ram: '12GB', storage: '256GB', camera: '50MP Leica', battery: '5240mAh', processor: 'Snapdragon 8 Elite', display: '6.36-inch AMOLED' },
+        variants: [{ color: 'Black', image: 'https://images.unsplash.com/photo-1701696255815-14a98bc1afcd?q=80&w=1064&auto=format&fit=crop' }]
+    },
+    {
+        id: '24',
+        name: 'Infinix Note 50 Pro',
+        brand: 'Infinix',
+        price: 74999,
+        image: 'https://images.unsplash.com/photo-1727513372253-5e7e260d918d?q=80&w=1074&auto=format&fit=crop',
+        description: 'Feature-packed Infinix Note series listing. Demo price only—confirm current market price and stock on WhatsApp.',
+        stockStatus: 'Check Availability',
+        specs: { ram: '8GB', storage: '256GB', camera: '50MP OIS', battery: '5200mAh', processor: 'Helio G100 Ultimate', display: '6.78-inch AMOLED' },
+        variants: [{ color: 'Titanium Gray', image: 'https://images.unsplash.com/photo-1727513372253-5e7e260d918d?q=80&w=1074&auto=format&fit=crop' }]
+    },
+    {
+        id: '25',
+        name: 'Tecno Camon 40 Pro',
+        brand: 'Tecno',
+        price: 69999,
+        image: 'https://images.unsplash.com/photo-1699796990081-f8eade0b84d9?q=80&w=1074&auto=format&fit=crop',
+        description: 'Tecno Camon camera-focused smartphone listing. Demo price only—please confirm the latest price and availability.',
+        stockStatus: 'Check Availability',
+        specs: { ram: '8GB', storage: '256GB', camera: '50MP OIS', battery: '5200mAh', processor: 'Helio G100 Ultimate', display: '6.78-inch AMOLED' },
+        variants: [{ color: 'Emerald Lake Green', image: 'https://images.unsplash.com/photo-1699796990081-f8eade0b84d9?q=80&w=1074&auto=format&fit=crop' }]
+    },
+    {
+        id: '26',
+        name: 'Vivo V50',
+        brand: 'Vivo',
+        price: 149999,
+        image: 'https://images.unsplash.com/photo-1746366782635-aabca81d2719?q=80&w=1160&auto=format&fit=crop',
+        description: 'Vivo portrait-focused smartphone listing. Demo price only—contact us to verify current price, PTA status and stock.',
+        stockStatus: 'Check Availability',
+        specs: { ram: '12GB', storage: '256GB', camera: '50MP ZEISS', battery: '6000mAh', processor: 'Snapdragon 7 Gen 3', display: '6.77-inch AMOLED' },
+        variants: [{ color: 'Rose Red', image: 'https://images.unsplash.com/photo-1746366782635-aabca81d2719?q=80&w=1160&auto=format&fit=crop' }]
+    }
+
+];
