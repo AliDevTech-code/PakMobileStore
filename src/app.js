@@ -110,7 +110,7 @@ function renderProducts() {
                  style="transition-delay: ${index * 50}ms"
                  onclick="openProductDetail('${product.id}')">
                 <div class="relative aspect-[4/5] overflow-hidden bg-slate-100">
-                    <img src="${product.image}" alt="${product.name}" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                    <img src="${product.image}" alt="${product.name}" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
                     <div class="absolute top-2 left-2 sm:top-3 sm:left-3">
                         <span class="bg-white/90 backdrop-blur-sm px-2 py-0.5 sm:px-3 sm:py-1 rounded-full text-[8px] sm:text-[10px] font-bold uppercase tracking-wider text-indigo-600 shadow-sm">${product.brand}</span>
                     </div>
@@ -214,7 +214,7 @@ function updateCartUI() {
         cartItemsContainer.innerHTML = cart.map(item => `
             <div class="flex gap-4 group animate-fade-in">
                 <div class="w-20 h-24 bg-slate-100 rounded-xl overflow-hidden flex-shrink-0">
-                    <img src="${item.image}" alt="${item.name}" class="w-full h-full object-cover">
+                    <img src="${item.image}" alt="${item.name}" loading="lazy" decoding="async" class="w-full h-full object-cover">
                 </div>
                 <div class="flex-1">
                     <div class="flex justify-between items-start mb-1">
@@ -291,7 +291,7 @@ window.openProductDetail = function(id) {
                 <div class="max-w-6xl mx-auto px-4 pt-6 pb-2 animate-fade-in-up w-full">
                     <div class="grid lg:grid-cols-2 gap-8 lg:gap-12 items-start">
                         <div class="aspect-square max-w-sm mx-auto lg:mx-0 rounded-3xl overflow-hidden bg-slate-100 border border-slate-200 shadow-xl">
-                            <img id="detail-main-image" src="${product.image}" alt="${product.name}" class="w-full h-full object-contain p-4">
+                            <img id="detail-main-image" src="${product.image}" alt="${product.name}" loading="lazy" decoding="async" class="w-full h-full object-contain p-4">
                         </div>
                         <div class="space-y-4">
                             <div>
@@ -351,7 +351,7 @@ window.openProductDetail = function(id) {
                                     ${related.slice(0, 3).map(p => `
                                         <div class="group cursor-pointer bg-white p-2 rounded-lg border border-slate-100 hover:border-indigo-500 transition-all shadow-sm" onclick="openProductDetail('${p.id}')">
                                             <div class="aspect-square rounded-md overflow-hidden bg-slate-50 mb-1">
-                                                <img src="${p.image}" alt="${p.name}" class="w-full h-full object-contain p-1 group-hover:scale-110 transition-transform duration-500">
+                                                <img src="${p.image}" alt="${p.name}" loading="lazy" decoding="async" class="w-full h-full object-contain p-1 group-hover:scale-110 transition-transform duration-500">
                                             </div>
                                             <h4 class="font-bold text-slate-900 text-[8px] truncate">${p.name}</h4>
                                             <p class="text-[8px] font-bold text-indigo-600">Rs. ${p.price.toLocaleString()}</p>
@@ -372,7 +372,7 @@ window.openProductDetail = function(id) {
                             ${related.map(p => `
                                 <div class="group cursor-pointer bg-white p-2.5 rounded-xl border border-slate-100 hover:border-indigo-500 transition-all shadow-sm" onclick="openProductDetail('${p.id}')">
                                     <div class="aspect-square rounded-lg overflow-hidden bg-slate-50 mb-2">
-                                        <img src="${p.image}" alt="${p.name}" class="w-full h-full object-contain p-2 group-hover:scale-110 transition-transform duration-500">
+                                        <img src="${p.image}" alt="${p.name}" loading="lazy" decoding="async" class="w-full h-full object-contain p-2 group-hover:scale-110 transition-transform duration-500">
                                     </div>
                                     <h4 class="font-bold text-slate-900 text-[10px] truncate">${p.name}</h4>
                                     <p class="text-[10px] font-bold text-indigo-600 mt-0.5">Rs. ${p.price.toLocaleString()}</p>
@@ -390,7 +390,7 @@ window.openProductDetail = function(id) {
                             ${related.slice(3, 20).map(p => `
                                 <div class="group cursor-pointer bg-white p-3 rounded-2xl border border-slate-100 hover:border-indigo-500 transition-all shadow-sm" onclick="openProductDetail('${p.id}')">
                                     <div class="aspect-square rounded-xl overflow-hidden bg-slate-50 mb-3">
-                                        <img src="${p.image}" alt="${p.name}" class="w-full h-full object-contain p-2 group-hover:scale-110 transition-transform duration-500">
+                                        <img src="${p.image}" alt="${p.name}" loading="lazy" decoding="async" class="w-full h-full object-contain p-2 group-hover:scale-110 transition-transform duration-500">
                                     </div>
                                     <h4 class="font-bold text-slate-900 text-xs truncate">${p.name}</h4>
                                     <p class="text-xs font-bold text-indigo-600 mt-1">Rs. ${p.price.toLocaleString()}</p>

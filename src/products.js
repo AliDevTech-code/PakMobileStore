@@ -294,4 +294,70 @@ export const PRODUCTS = [
         variants: [{ color: 'Rose Red', image: 'https://images.unsplash.com/photo-1746366782635-aabca81d2719?q=80&w=1160&auto=format&fit=crop' }]
     }
 
+    ,
+    {
+        id: '27', name: 'Vivo V80 FE', brand: 'Vivo', price: 159999,
+        image: 'https://images.unsplash.com/photo-1746366782635-aabca81d2719?q=80&w=900&auto=format&fit=crop',
+        description: 'Vivo V80 FE 8GB/128GB smartphone listing. Price is an indicative launch price; confirm stock, exact variant and PTA status on WhatsApp.',
+        stockStatus: 'Confirm Availability',
+        specs: { ram: '8GB', storage: '128GB', camera: '50MP ZEISS', battery: '7000mAh', processor: 'Dimensity 7400', display: 'AMOLED' },
+        variants: [{ color: 'Confirm Color', image: 'https://images.unsplash.com/photo-1746366782635-aabca81d2719?q=80&w=900&auto=format&fit=crop' }]
+    },
+    {
+        id: '28', name: 'Samsung Galaxy A07s', brand: 'Samsung', price: 47999,
+        image: 'https://images.unsplash.com/photo-1675285776817-632fb95aff51?q=80&w=900&auto=format&fit=crop',
+        description: 'Samsung Galaxy A07s 4GB/64GB budget smartphone listing. Price is reported and should be reconfirmed before ordering.',
+        stockStatus: 'Confirm Availability',
+        specs: { ram: '4GB', storage: '64GB', camera: 'Confirm variant', battery: 'Confirm variant', processor: 'Confirm variant', display: 'Confirm variant' },
+        variants: [{ color: 'Confirm Color', image: 'https://images.unsplash.com/photo-1675285776817-632fb95aff51?q=80&w=900&auto=format&fit=crop' }]
+    },
+    {
+        id: '29', name: 'Xiaomi Redmi 17 5G', brand: 'Xiaomi', price: 72999,
+        image: 'https://images.unsplash.com/photo-1701696255815-14a98bc1afcd?q=80&w=900&auto=format&fit=crop',
+        description: 'Xiaomi Redmi 17 5G 4GB/128GB listing. Indicative Pakistan market price; confirm exact variant and PTA status.',
+        stockStatus: 'Confirm Availability',
+        specs: { ram: '4GB', storage: '128GB', camera: 'Confirm variant', battery: 'Confirm variant', processor: 'Confirm variant', display: 'Confirm variant' },
+        variants: [{ color: 'Confirm Color', image: 'https://images.unsplash.com/photo-1701696255815-14a98bc1afcd?q=80&w=900&auto=format&fit=crop' }]
+    },
+    {
+        id: '30', name: 'OPPO A7 Pro 5G', brand: 'Oppo', price: 126099,
+        image: 'https://images.unsplash.com/photo-1699796990081-f8eade0b84d9?q=80&w=900&auto=format&fit=crop',
+        description: 'OPPO A7 Pro 5G smartphone listing. Market listing price is indicative; message us to confirm availability and configuration.',
+        stockStatus: 'Confirm Availability',
+        specs: { ram: '8GB', storage: '256GB', camera: 'Confirm variant', battery: 'Confirm variant', processor: 'Dimensity 6360 Max', display: 'Confirm variant' },
+        variants: [{ color: 'Confirm Color', image: 'https://images.unsplash.com/photo-1699796990081-f8eade0b84d9?q=80&w=900&auto=format&fit=crop' }]
+    },
+    {
+        id: '31', name: 'Vivo V80', brand: 'Vivo', price: 186995,
+        image: 'https://images.unsplash.com/photo-1746366782635-aabca81d2719?q=80&w=900&auto=format&fit=crop',
+        description: 'Vivo V80 smartphone listing. Indicative Pakistan retail listing; confirm current price, stock and PTA approval.',
+        stockStatus: 'Confirm Availability',
+        specs: { ram: 'Confirm variant', storage: 'Confirm variant', camera: 'Confirm variant', battery: 'Confirm variant', processor: 'Confirm variant', display: 'Confirm variant' },
+        variants: [{ color: 'Confirm Color', image: 'https://images.unsplash.com/photo-1746366782635-aabca81d2719?q=80&w=900&auto=format&fit=crop' }]
+    },
+    {
+        id: '32', name: 'Motorola Edge 70 Pro', brand: 'Motorola', price: 173199,
+        image: 'https://images.unsplash.com/photo-1716930686282-ea19761e78a5?q=80&w=900&auto=format&fit=crop',
+        description: 'Motorola Edge 70 Pro 12GB/512GB listing. Indicative market price; confirm stock and local warranty before purchase.',
+        stockStatus: 'Confirm Availability',
+        specs: { ram: '12GB', storage: '512GB', camera: 'Confirm variant', battery: '6500mAh', processor: 'Dimensity 8500 Extreme', display: '6.78-inch' },
+        variants: [{ color: 'Confirm Color', image: 'https://images.unsplash.com/photo-1716930686282-ea19761e78a5?q=80&w=900&auto=format&fit=crop' }]
+    },
+    {
+        id: '33', name: 'Infinix Hot 70 Pro', brand: 'Infinix', price: 84999,
+        image: 'https://images.unsplash.com/photo-1727513372253-5e7e260d918d?q=80&w=900&auto=format&fit=crop',
+        description: 'Infinix Hot 70 Pro 8GB/128GB listing. Indicative price; contact us to confirm exact variant and availability.',
+        stockStatus: 'Confirm Availability',
+        specs: { ram: '8GB', storage: '128GB', camera: '50MP', battery: 'Confirm variant', processor: 'Confirm variant', display: '6.76-inch' },
+        variants: [{ color: 'Confirm Color', image: 'https://images.unsplash.com/photo-1727513372253-5e7e260d918d?q=80&w=900&auto=format&fit=crop' }]
+    },
+    {
+        id: '34', name: 'Nubia Neo 3 5G', brand: 'Nubia', price: 69999,
+        image: 'https://images.unsplash.com/photo-1615215271533-eab8c3d9cb34?q=80&w=900&auto=format&fit=crop',
+        description: 'Nubia Neo 3 5G gaming-style smartphone listing. Indicative Pakistan price; confirm exact variant and stock on WhatsApp.',
+        stockStatus: 'Confirm Availability',
+        specs: { ram: 'Confirm variant', storage: 'Confirm variant', camera: 'Confirm variant', battery: 'Confirm variant', processor: 'Confirm variant', display: 'Confirm variant' },
+        variants: [{ color: 'Confirm Color', image: 'https://images.unsplash.com/photo-1615215271533-eab8c3d9cb34?q=80&w=900&auto=format&fit=crop' }]
+    }
+
 ];
